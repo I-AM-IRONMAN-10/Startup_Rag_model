@@ -1,0 +1,800 @@
+================================================================================
+SAN ACI COMPANY RULES AND REGULATIONS
+Fusion of Artificial Intelligence and Cybersecurity
+================================================================================
+Document Version: 1.0
+Effective Date: 2026-04-30
+Prepared By: SAN ACI Founding Committee
+Classification: Internal Governance Document — RAG Indexed
+================================================================================
+
+TABLE OF CONTENTS
+-----------------
+SECTION 1:  Company Overview and Mission
+SECTION 2:  Legal Structure and Incorporation
+SECTION 3:  Corporate Governance
+SECTION 4:  Organizational Structure
+SECTION 5:  Membership, Roles, and Responsibilities
+SECTION 6:  Employee Code of Conduct
+SECTION 7:  AI Ethics and Usage Policy
+SECTION 8:  Cybersecurity Policies and Standards
+SECTION 9:  Data Privacy and Protection Policy
+SECTION 10: Intellectual Property (IP) Policy
+SECTION 11: Confidentiality and Non-Disclosure
+SECTION 12: Product Development and Engineering Standards
+SECTION 13: Client and Customer Relations
+SECTION 14: Financial Controls and Accounting
+SECTION 15: Procurement and Vendor Management
+SECTION 16: Human Resources Policy
+SECTION 17: Compensation, Benefits, and Equity
+SECTION 18: Performance Management
+SECTION 19: Remote Work and Flexible Work Policy
+SECTION 20: Health, Safety, and Wellness
+SECTION 21: Anti-Harassment and Anti-Discrimination
+SECTION 22: Whistleblower and Ethics Reporting Policy
+SECTION 23: Social Media and Public Communications
+SECTION 24: Risk Management Framework
+SECTION 25: Incident Response Policy
+SECTION 26: Compliance and Regulatory Adherence
+SECTION 27: Exit, Termination, and Offboarding Policy
+SECTION 28: Amendments and Document Control
+
+================================================================================
+SECTION 1: COMPANY OVERVIEW AND MISSION
+================================================================================
+
+1.1 Company Name
+Company legal name: SAN ACI Private Limited (hereinafter referred to as "SAN ACI" or "the Company").
+
+1.2 Nature of Business
+SAN ACI is a next-generation technology startup specializing in the convergence of Artificial Intelligence (AI) and Cybersecurity. The Company builds AI-powered security products, platforms, threat intelligence systems, and consulting services for enterprises, governments, and critical infrastructure providers globally.
+
+1.3 Mission Statement
+To deliver intelligent, autonomous, and adaptive cybersecurity solutions powered by AI that safeguard the digital world from evolving threats.
+
+1.4 Vision Statement
+To be the world's most trusted AI-cybersecurity company, setting the global standard for proactive, intelligent digital defense.
+
+1.5 Core Values
+- INTEGRITY: We act with honesty, transparency, and ethical accountability in all decisions.
+- INNOVATION: We push the boundaries of what is possible at the intersection of AI and security.
+- SECURITY FIRST: Security is not an afterthought. It is embedded in every product, process, and person.
+- TRUST: We earn and maintain the trust of our clients, employees, and partners at all times.
+- EXCELLENCE: We deliver high-quality, reliable, and scalable solutions without compromise.
+- INCLUSIVITY: We build a diverse, equitable, and respectful workplace for all.
+
+1.6 Business Domains
+- AI-Powered Threat Detection and Response
+- Autonomous Security Operations Center (SOC) Solutions
+- AI-Driven Vulnerability Management
+- Cybersecurity Consulting and Advisory
+- Zero Trust Architecture Implementation
+- AI Model Security and Adversarial Robustness
+- Data Security and Privacy Engineering
+- Identity and Access Management (IAM) powered by AI
+
+================================================================================
+SECTION 2: LEGAL STRUCTURE AND INCORPORATION
+================================================================================
+
+2.1 Legal Entity
+SAN ACI shall be incorporated as a Private Limited Company under the applicable laws of its jurisdiction of registration. The Company shall comply with all corporate laws, regulations, and statutes applicable to its legal form.
+
+2.2 Registered Office
+The Company shall maintain a registered office at a physical address as declared at the time of incorporation. Any change to the registered office shall be notified to relevant authorities within required timelines.
+
+2.3 Corporate Identification
+The Company shall obtain and maintain all required corporate identifications including but not limited to:
+- Company Identification Number (CIN)
+- Tax Identification Number (TIN) / Employer Identification Number (EIN)
+- Goods and Services Tax (GST) or applicable indirect tax registration
+- Professional Employer Organization (PEO) or employer registration
+- Business licenses applicable to jurisdictions of operation
+
+2.4 Shareholders Agreement
+All shareholders of SAN ACI shall sign a Shareholders Agreement that governs ownership rights, transfer restrictions, anti-dilution provisions, tag-along and drag-along rights, and exit mechanisms. The Shareholders Agreement shall take precedence over individual share certificates in matters of dispute.
+
+2.5 Share Classes
+The Company may issue multiple classes of shares, including but not limited to Ordinary Shares, Preference Shares, and Employee Stock Option (ESOP) pool shares. Rights attached to each class shall be documented in the Articles of Association.
+
+2.6 Articles of Association (AoA)
+The Company shall maintain a current and binding Articles of Association that governs its internal management. The AoA shall be reviewed annually and updated in accordance with any changes to applicable laws or shareholder decisions.
+
+================================================================================
+SECTION 3: CORPORATE GOVERNANCE
+================================================================================
+
+3.1 Board of Directors
+SAN ACI shall be governed by a Board of Directors (the "Board"). The Board shall be responsible for strategic oversight, risk management, and major corporate decisions.
+
+3.2 Board Composition
+The Board shall consist of a minimum of three (3) and a maximum of nine (9) directors. The composition shall include:
+- Founder Directors (minimum 1)
+- Independent Non-Executive Directors (minimum 1 after Series A funding)
+- Investor Nominee Directors (as per shareholder agreements)
+
+3.3 Board Meetings
+The Board shall meet at least once every quarter. A minimum of 50% of directors must be present to constitute a quorum. Meetings may be conducted in-person, virtually, or by written resolution where permitted by law.
+
+3.4 Board Resolutions
+Major decisions including fundraising, mergers and acquisitions, key executive appointments, expenditure above defined thresholds, and IP licensing shall require Board approval by majority vote, unless a special resolution is required (two-thirds majority).
+
+3.5 Advisory Board
+The Company may constitute an Advisory Board of industry experts, AI researchers, and cybersecurity practitioners to provide non-binding strategic guidance. Advisory Board members shall be compensated through advisory shares or a defined retainer.
+
+3.6 Committees
+The Board may establish the following committees:
+- Audit and Finance Committee
+- Risk and Compliance Committee
+- Compensation and HR Committee
+- Technology and Product Committee
+Each committee shall have a defined charter, responsibilities, and reporting cadence.
+
+3.7 Executive Leadership
+The Company shall appoint the following executive roles as it scales:
+- Chief Executive Officer (CEO)
+- Chief Technology Officer (CTO)
+- Chief Information Security Officer (CISO)
+- Chief Product Officer (CPO)
+- Chief Financial Officer (CFO)
+- Chief People Officer / VP of Human Resources
+
+3.8 Conflicts of Interest
+All directors and executives must disclose any actual or potential conflicts of interest to the Board immediately. Directors with a conflict shall recuse themselves from relevant discussions and voting.
+
+================================================================================
+SECTION 4: ORGANIZATIONAL STRUCTURE
+================================================================================
+
+4.1 Departments
+SAN ACI shall organize its operations into the following departments:
+- Engineering and Product Development
+- Artificial Intelligence and Machine Learning Research
+- Cybersecurity Operations
+- Sales and Business Development
+- Marketing and Brand
+- Legal, Compliance, and Risk
+- Finance and Accounting
+- Human Resources and People Operations
+- Customer Success
+
+4.2 Reporting Lines
+Each department shall have a designated department head who reports to a C-Suite executive. Reporting lines shall be documented in an organizational chart that is reviewed quarterly.
+
+4.3 Functional Collaboration
+Departments shall operate collaboratively through cross-functional teams for specific projects or products. All cross-functional teams shall have a designated project lead and defined goals, timelines, and deliverables.
+
+================================================================================
+SECTION 5: MEMBERSHIP, ROLES, AND RESPONSIBILITIES
+================================================================================
+
+5.1 Founders
+Founders hold equity and strategic responsibility for the Company's direction. Founder rights and obligations are governed by the Founders Agreement and the Shareholders Agreement.
+
+5.2 Employees
+All individuals engaged on a full-time or part-time basis under an employment contract are employees of SAN ACI. Employees are bound by all policies in this document and any supplementary HR policies.
+
+5.3 Contractors and Consultants
+Contractors and consultants engaged under a services agreement must sign a separate Contractor Agreement that includes confidentiality, IP assignment, and compliance clauses. Contractors are subject to the cybersecurity and data handling policies of SAN ACI.
+
+5.4 Interns
+Interns shall be engaged under a defined internship agreement. They shall receive mentorship, structured learning goals, and comply with all applicable company policies.
+
+5.5 Advisors
+Advisors must sign an Advisor Agreement prior to engagement. Advisors shall not have access to confidential technical IP unless specifically required and covered by an NDA.
+
+================================================================================
+SECTION 6: EMPLOYEE CODE OF CONDUCT
+================================================================================
+
+6.1 General Standards
+All employees shall conduct themselves with professionalism, integrity, and respect at all times — internally with colleagues and externally with clients, vendors, and the public.
+
+6.2 Attendance and Punctuality
+Employees are expected to maintain regular attendance and meet their committed working hours. Absences must be communicated in advance to the immediate manager and recorded through the HR system.
+
+6.3 Professional Behavior
+Employees must:
+- Maintain honest and respectful communication at all times.
+- Represent SAN ACI positively in all professional interactions.
+- Avoid behavior that could embarrass, damage, or harm the reputation of the Company.
+- Refrain from using company resources for unauthorized personal or political activities.
+
+6.4 Dress Code
+Employees are expected to dress appropriately for their role and work environment. Client-facing roles may require formal or business casual attire. Remote working does not exempt employees from maintaining professional presentation during video calls.
+
+6.5 Use of Company Assets
+Company equipment, software, communication tools, and systems are provided for professional use. Personal use is limited and must not interfere with productivity or violate security policies. Unauthorized installation of software on company devices is prohibited.
+
+6.6 Zero Tolerance Violations
+The following actions shall result in immediate disciplinary action, up to and including termination:
+- Theft or fraud of any company or client assets.
+- Deliberate breach of cybersecurity protocols.
+- Unauthorized access or disclosure of confidential data.
+- Misrepresentation of qualifications or work performed.
+- Harassment or discrimination of any kind.
+- Unauthorized use or sabotage of AI systems.
+
+================================================================================
+SECTION 7: AI ETHICS AND USAGE POLICY
+================================================================================
+
+7.1 Principle of Responsible AI
+SAN ACI is committed to building and deploying AI systems that are safe, fair, transparent, explainable, and accountable. No AI system shall be deployed in production without passing an ethical review.
+
+7.2 Prohibited AI Uses
+The following uses of AI are strictly prohibited within SAN ACI and in any product or service delivered to clients:
+- AI systems designed to deceive humans into believing they are interacting with a human without disclosure.
+- AI used for unlawful mass surveillance or tracking of individuals without consent.
+- AI trained on data obtained through unauthorized access or breach of privacy.
+- AI weaponized for offensive cyberattacks against civilian infrastructure.
+- AI systems that discriminate unlawfully based on race, gender, religion, age, disability, or other protected characteristics.
+
+7.3 AI Development Standards
+All AI models developed at SAN ACI must:
+- Be trained on clean, consented, and auditable datasets.
+- Be tested for bias, fairness, and adversarial robustness before deployment.
+- Have explainability mechanisms (e.g., SHAP, LIME) for high-stakes decisions.
+- Undergo version control and model registry tracking.
+- Be subject to a post-deployment monitoring plan.
+
+7.4 AI Risk Levels
+AI systems shall be classified by risk level:
+- LOW RISK: Internal tools, analytics dashboards. Standard review required.
+- MEDIUM RISK: Automated threat detection, anomaly flagging. Peer review and ethics check required.
+- HIGH RISK: Autonomous response systems, systems impacting human decisions. Full ethics board review, red-team testing, and legal compliance review required before deployment.
+
+7.5 Generative AI Usage
+Employees using generative AI tools (e.g., large language models) in their work must:
+- Not input confidential client data, trade secrets, or personal data into public or third-party AI tools.
+- Review and validate all AI-generated outputs before use.
+- Disclose use of generative AI in deliverables where required by client agreements.
+
+7.6 AI Ethics Committee
+SAN ACI shall establish an AI Ethics Committee comprising members from engineering, legal, product, and external advisors. The committee shall review high-risk AI deployments and formulate ongoing ethical guidelines.
+
+================================================================================
+SECTION 8: CYBERSECURITY POLICIES AND STANDARDS
+================================================================================
+
+8.1 Security-First Mandate
+Security is a non-negotiable core principle of SAN ACI. All products, systems, processes, and personnel must adhere to the highest cybersecurity standards.
+
+8.2 Security Frameworks
+SAN ACI shall align its security practices with globally recognized frameworks including:
+- NIST Cybersecurity Framework (CSF)
+- ISO/IEC 27001 Information Security Management
+- SOC 2 Type II
+- OWASP Top 10 for application security
+- CIS Controls
+- MITRE ATT&CK Framework for threat intelligence
+
+8.3 Access Control
+- All systems must enforce Role-Based Access Control (RBAC) and the principle of least privilege.
+- Multi-Factor Authentication (MFA) is mandatory for all company systems, cloud accounts, and client-facing portals.
+- Privileged Access Management (PAM) must be implemented for all administrative accounts.
+
+8.4 Network Security
+- All company network traffic must be encrypted using industry-standard protocols (TLS 1.2 or higher).
+- The internal network must be segmented to limit lateral movement in the event of a breach.
+- All endpoints must be protected by endpoint detection and response (EDR) solutions.
+- Virtual Private Network (VPN) or Zero Trust Network Access (ZTNA) must be used for all remote access.
+
+8.5 Vulnerability Management
+- All systems and applications must undergo regular vulnerability scanning (minimum monthly).
+- Critical vulnerabilities (CVSS score 9.0 and above) must be patched within 24 hours.
+- High vulnerabilities (CVSS 7.0-8.9) must be patched within 7 days.
+- Medium vulnerabilities must be patched within 30 days.
+- A penetration test by a qualified third party must be conducted at least annually.
+
+8.6 Secure Software Development
+- All code must be reviewed by at least one peer before merging into production.
+- Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) must be integrated into the CI/CD pipeline.
+- Secrets (API keys, passwords, tokens) must never be hardcoded in code. All secrets must be stored in an approved secrets manager.
+- Dependencies must be scanned for known vulnerabilities using software composition analysis (SCA) tools.
+
+8.7 Employee Security Awareness
+- All employees must complete mandatory cybersecurity awareness training within 30 days of joining.
+- Refresher training must be completed annually.
+- Employees are required to report phishing attempts and suspected incidents immediately to the Security team.
+- Simulated phishing exercises shall be conducted quarterly.
+
+8.8 Physical Security
+- All company offices must have access control systems restricting entry to authorized personnel.
+- Server rooms and hardware infrastructure must be secured with additional authentication.
+- Employees must lock screens and secure workstations when leaving their desks.
+- Visitors must be logged, escorted, and must not have unattended access to operational areas.
+
+================================================================================
+SECTION 9: DATA PRIVACY AND PROTECTION POLICY
+================================================================================
+
+9.1 Commitment to Privacy
+SAN ACI treats the privacy of individuals — customers, employees, partners, and end users — as a fundamental right. The Company complies with all applicable data protection laws.
+
+9.2 Applicable Regulations
+SAN ACI shall comply with relevant regulations including but not limited to:
+- General Data Protection Regulation (GDPR) — for EU-based data subjects.
+- California Consumer Privacy Act (CCPA) — for California residents.
+- India's Digital Personal Data Protection Act (DPDPA) — for Indian residents.
+- Payment Card Industry Data Security Standard (PCI DSS) — for payment data.
+- Health Insurance Portability and Accountability Act (HIPAA) — if healthcare data is processed.
+
+9.3 Data Classification
+All data processed by SAN ACI shall be classified as:
+- PUBLIC: Freely available to the public.
+- INTERNAL: For internal business use only, not intended for external sharing.
+- CONFIDENTIAL: Sensitive business data with restricted access.
+- RESTRICTED: Highly sensitive data (personal data, financial data, security credentials) with strict access controls.
+
+9.4 Data Collection
+Data shall only be collected for specified, explicit, and legitimate purposes. The Company shall not collect more data than is necessary (data minimization principle).
+
+9.5 Data Retention
+Data shall not be retained longer than necessary for its purpose. A Data Retention Schedule shall define retention periods by category. Upon expiration, data shall be securely deleted or anonymized.
+
+9.6 Data Subject Rights
+Individuals whose data is processed by SAN ACI have the right to:
+- Access their personal data.
+- Correct inaccurate data.
+- Request deletion of their data ("Right to be Forgotten").
+- Object to certain processing activities.
+- Data portability where applicable.
+
+9.7 Data Breach Response
+In the event of a personal data breach:
+- The Security team must be notified immediately upon discovery.
+- Affected individuals and relevant regulators must be notified within 72 hours where required by law.
+- A full post-incident review must be completed within 30 days.
+
+================================================================================
+SECTION 10: INTELLECTUAL PROPERTY (IP) POLICY
+================================================================================
+
+10.1 Company Ownership of IP
+All intellectual property created by employees, contractors, or consultants during the course of their engagement with SAN ACI, using Company resources, or related to the Company's business, shall be the exclusive property of SAN ACI.
+
+10.2 IP Assignment
+All employees and contractors must sign an IP Assignment Agreement prior to commencing work. This includes patents, copyrights, software, trade secrets, algorithms, datasets, and AI model architectures.
+
+10.3 Prior IP
+Employees must disclose any prior inventions or IP they wish to exclude from Company ownership before signing the IP Assignment Agreement. Undisclosed prior IP used in company work shall be deemed assigned to the Company.
+
+10.4 Open Source Usage
+Use of open-source software in SAN ACI products must be reviewed and approved. Copyleft licenses (e.g., GPL) must not be incorporated into proprietary SAN ACI code without explicit Legal review. An approved open-source inventory must be maintained.
+
+10.5 Patent Filings
+SAN ACI shall evaluate and pursue patent protection for novel innovations. Employees are encouraged to disclose inventions through the internal Invention Disclosure Form. The Company shall compensate inventors for awarded patents per the IP Incentive Policy.
+
+10.6 Trademark and Brand Protection
+The SAN ACI name, logo, and all associated brand assets are registered or pending trademarks of the Company. Unauthorized use by employees or third parties is strictly prohibited.
+
+================================================================================
+SECTION 11: CONFIDENTIALITY AND NON-DISCLOSURE
+================================================================================
+
+11.1 Confidential Information
+Confidential information includes, but is not limited to: business strategies, product roadmaps, proprietary algorithms, AI model architectures, client data, pricing, financial information, security vulnerabilities, source code, and personnel information.
+
+11.2 Obligations
+All employees, contractors, advisors, and partners must:
+- Keep all confidential information strictly private during and after their engagement.
+- Only share confidential information on a "need to know" basis.
+- Use confidential information solely for authorized company purposes.
+
+11.3 Non-Disclosure Agreements (NDAs)
+NDAs must be signed by:
+- All employees at the time of onboarding.
+- All contractors and consultants before engagement.
+- All partners, vendors, and clients before sharing confidential information.
+
+11.4 Post-Employment Obligations
+Confidentiality obligations survive the termination of employment or engagement. Former employees and contractors must not disclose or use SAN ACI confidential information for a period of no less than three (3) years after their departure, or permanently for trade secrets.
+
+================================================================================
+SECTION 12: PRODUCT DEVELOPMENT AND ENGINEERING STANDARDS
+================================================================================
+
+12.1 Development Methodology
+SAN ACI follows Agile development methodology with two-week sprint cycles. All teams must use the approved project management and issue tracking platform.
+
+12.2 Version Control
+All code must be stored in a Git-based version control system (the approved internal repository). Direct pushes to main or production branches without a pull request review are prohibited.
+
+12.3 Code Review
+All code changes must pass a minimum of one peer review before merging. Code reviews must check for functionality, security vulnerabilities, code quality, and adherence to coding standards.
+
+12.4 Testing Requirements
+All features must include:
+- Unit tests (minimum 80% code coverage for new code).
+- Integration tests for API endpoints.
+- Security tests as part of the CI/CD pipeline.
+- User acceptance testing (UAT) sign-off before production release.
+
+12.5 Documentation
+All products, APIs, models, and internal tools must be documented. Documentation must be kept up to date with each release. Lack of documentation is grounds for blocking a release.
+
+12.6 AI Model Lifecycle Management
+AI models must follow a structured lifecycle:
+- Data Acquisition and Preparation
+- Model Design and Architecture Selection
+- Training and Validation
+- Bias and Fairness Testing
+- Security and Adversarial Testing
+- Ethics Review
+- Deployment and Monitoring
+- Retraining and Deprecation
+
+12.7 Release Management
+All production releases must follow a defined Change Management Process including change request, impact assessment, testing sign-off, rollback plan, and post-release monitoring.
+
+================================================================================
+SECTION 13: CLIENT AND CUSTOMER RELATIONS
+================================================================================
+
+13.1 Client Agreements
+All client engagements must be covered by a signed Master Services Agreement (MSA) or Statement of Work (SoW) before work commences. Both documents must be reviewed by Legal before execution.
+
+13.2 Service Level Agreements (SLAs)
+All products and services must have defined SLAs covering uptime, response time, and resolution time. SLA breaches must be reported to the Customer Success and executive teams immediately.
+
+13.3 Client Data Handling
+Client data must be stored, processed, and transmitted only within the systems and regions specified in the client agreement. Client data must not be used for any purpose other than delivering the contracted service.
+
+13.4 Client Communication
+Client communication must be professional, timely, and documented. All significant client decisions, changes, and escalations must be recorded in writing.
+
+13.5 Client Termination
+If a client terminates services, all client data must be returned or securely deleted within 30 days of termination, unless legally required to retain it, and a data destruction certificate must be provided.
+
+================================================================================
+SECTION 14: FINANCIAL CONTROLS AND ACCOUNTING
+================================================================================
+
+14.1 Accounting Standards
+SAN ACI shall maintain its financial records in accordance with the applicable accounting standards (e.g., GAAP, IFRS) as required by the jurisdiction of incorporation.
+
+14.2 Spending Authority
+Expenditures must be authorized as follows:
+- Under $1,000: Employee with manager approval.
+- $1,000 - $10,000: Department Head approval.
+- $10,000 - $100,000: CFO approval.
+- Above $100,000: Board approval required.
+
+14.3 Expense Reimbursement
+Employees may be reimbursed for legitimate business expenses incurred in the course of their duties. Receipts must be submitted within 30 days through the approved expense management system.
+
+14.4 Financial Reporting
+Financial statements must be prepared monthly and reviewed by the CFO. Annual financial statements must be audited by an independent external auditor.
+
+14.5 Anti-Fraud Controls
+SAN ACI maintains a zero-tolerance policy for financial fraud. Segregation of duties must be enforced for all financial transactions. Regular internal audits shall be conducted.
+
+14.6 Fundraising and Investor Relations
+All equity and debt fundraising activities must be approved by the Board. Investor communications and disclosures must comply with applicable securities laws. Unauthorized disclosure of financial information to third parties is prohibited.
+
+================================================================================
+SECTION 15: PROCUREMENT AND VENDOR MANAGEMENT
+================================================================================
+
+15.1 Vendor Onboarding
+All new vendors must complete a vendor onboarding process including business verification, data security questionnaire, and signing of the Company's standard vendor terms or an equivalent NDA.
+
+15.2 Vendor Risk Assessment
+Vendors who will have access to Company or client data must undergo a security risk assessment before engagement. High-risk vendors must be re-assessed annually.
+
+15.3 Approved Vendors
+A list of approved vendors shall be maintained by the Finance and Procurement team. Employees must not engage vendors not on the approved list without prior authorization.
+
+15.4 Vendor Contracts
+All vendor engagements above a defined threshold must be covered by a written contract that includes data protection, confidentiality, IP ownership, SLA, and termination provisions.
+
+================================================================================
+SECTION 16: HUMAN RESOURCES POLICY
+================================================================================
+
+16.1 Recruitment and Hiring
+SAN ACI shall hire based on merit, skills, cultural alignment, and potential. Job postings must be reviewed by HR and the hiring manager. All offers must be approved by HR and the relevant C-Suite executive.
+
+16.2 Background Verification
+All new hires must undergo background verification including identity, employment history, and for senior and security-sensitive roles, criminal background checks, in compliance with applicable law.
+
+16.3 Onboarding
+A structured onboarding program shall be provided to all new employees covering company culture, tools, policies, role-specific training, and security awareness.
+
+16.4 Probation Period
+All new employees shall serve a probation period of 90 days. During this period, either party may terminate employment with shorter notice. Confirmation of employment is subject to satisfactory performance during probation.
+
+16.5 Employment Records
+HR shall maintain accurate and up-to-date employment records for all employees. Records shall be stored securely and access shall be restricted to authorized HR personnel.
+
+16.6 Leave Policy
+Employees are entitled to the following leaves per year (subject to local laws):
+- Annual / Paid Time Off (PTO): Minimum 20 days.
+- Sick Leave: Minimum 10 days.
+- Maternity Leave: As per applicable law (minimum 26 weeks where mandated).
+- Paternity Leave: Minimum 2 weeks.
+- Bereavement Leave: 5 days for immediate family.
+- Public Holidays: As per the company holiday calendar.
+
+================================================================================
+SECTION 17: COMPENSATION, BENEFITS, AND EQUITY
+================================================================================
+
+17.1 Compensation Philosophy
+SAN ACI aims to offer competitive compensation benchmarked against industry standards for AI and cybersecurity roles. Compensation shall be reviewed annually.
+
+17.2 Salary Structure
+Salaries shall be defined in the individual employment contract. Salary revisions shall be based on performance reviews, market benchmarking, and company financial health.
+
+17.3 Variable Pay / Bonus
+Employees may be eligible for performance-based bonuses tied to individual and company goals. Bonus structures shall be communicated at the beginning of each financial year.
+
+17.4 Employee Stock Option Plan (ESOP)
+SAN ACI shall maintain an ESOP pool to align long-term employee incentives with company growth. Options shall vest over a 4-year period with a 1-year cliff. Detailed terms shall be governed by the ESOP Plan Document.
+
+17.5 Benefits
+Benefits offered may include:
+- Health insurance (employee and dependents).
+- Life and accidental insurance.
+- Internet and equipment allowances for remote employees.
+- Learning and development budget.
+- Mental health and wellness support.
+
+================================================================================
+SECTION 18: PERFORMANCE MANAGEMENT
+================================================================================
+
+18.1 Performance Review Cycle
+Employees shall undergo a formal performance review twice a year (mid-year and end-of-year). Goal setting must be completed at the start of each review period.
+
+18.2 Goal Framework
+Goals shall be set using the OKR (Objectives and Key Results) framework. Individual OKRs must align with departmental and company-level OKRs.
+
+18.3 Continuous Feedback
+Managers are expected to provide regular, constructive feedback — not only at review time. Employees are encouraged to solicit 360-degree feedback from peers and stakeholders.
+
+18.4 Performance Improvement Plan (PIP)
+Employees not meeting performance expectations may be placed on a Performance Improvement Plan (PIP) with clearly defined goals, timelines, and support mechanisms. Failure to meet PIP goals may result in termination.
+
+================================================================================
+SECTION 19: REMOTE WORK AND FLEXIBLE WORK POLICY
+================================================================================
+
+19.1 Remote Work Eligibility
+SAN ACI supports remote and hybrid work models. Eligibility for full remote work is role-dependent and requires manager and HR approval.
+
+19.2 Home Office Standards
+Remote employees must maintain a safe, professional, and distraction-minimized workspace. Company-approved equipment must be used for all work activities.
+
+19.3 Security Requirements for Remote Work
+Remote employees must:
+- Use a company-approved VPN or ZTNA client for all work activity.
+- Not conduct sensitive work on public Wi-Fi without VPN protection.
+- Lock screens and secure devices when not in use.
+- Never allow family members or others to use company devices.
+
+19.4 Availability Expectations
+Remote employees must be reachable during agreed core working hours. Meeting attendance, responsiveness, and deliverable quality standards remain unchanged for remote workers.
+
+================================================================================
+SECTION 20: HEALTH, SAFETY, AND WELLNESS
+================================================================================
+
+20.1 Safe Workplace
+SAN ACI is committed to maintaining a physically and psychologically safe workplace. All workplace hazards must be reported and addressed promptly.
+
+20.2 Ergonomics
+Employees working at desks for extended periods must be provided with ergonomic assessments and appropriate equipment to prevent occupational strain or injury.
+
+20.3 Mental Health
+SAN ACI recognizes the importance of mental health. Employees have access to mental health resources including confidential counseling or Employee Assistance Programs (EAP).
+
+20.4 Substance Abuse
+Employees must not be under the influence of alcohol, controlled substances, or any substance that impairs performance or safety while at work or representing the Company.
+
+================================================================================
+SECTION 21: ANTI-HARASSMENT AND ANTI-DISCRIMINATION
+================================================================================
+
+21.1 Zero Tolerance Policy
+SAN ACI has a zero-tolerance policy for harassment, bullying, intimidation, or discrimination of any kind. This applies in all work-related settings including virtual environments, conferences, and client meetings.
+
+21.2 Protected Characteristics
+No employee, contractor, or applicant shall be discriminated against on the basis of race, color, religion, national origin, gender, gender identity, sexual orientation, age, disability, marital status, pregnancy, or any other characteristic protected by applicable law.
+
+21.3 Sexual Harassment
+Sexual harassment — whether physical, verbal, or digital — will not be tolerated. Employees must report incidents through the designated HR channel or ethics hotline.
+
+21.4 Reporting and Investigation
+All complaints of harassment or discrimination shall be investigated promptly, fairly, and confidentially. Retaliation against any individual who reports harassment in good faith is strictly prohibited.
+
+21.5 Consequences
+Substantiated findings of harassment or discrimination shall result in disciplinary action, up to and including immediate termination of employment or engagement.
+
+================================================================================
+SECTION 22: WHISTLEBLOWER AND ETHICS REPORTING POLICY
+================================================================================
+
+22.1 Reporting Channels
+SAN ACI provides the following channels for raising ethics concerns:
+- Direct HR reporting.
+- Ethics hotline or anonymous reporting tool.
+- Confidential escalation to the Board or Audit Committee for senior-level concerns.
+
+22.2 Protection for Reporters
+Employees who report concerns in good faith shall be protected from retaliation. The identity of whistleblowers shall be kept confidential to the greatest extent possible.
+
+22.3 Scope of Reportable Issues
+Reportable concerns include but are not limited to:
+- Fraud or financial irregularities.
+- Data breaches or security violations.
+- Violations of this policy document or applicable laws.
+- Misuse of AI systems or client data.
+- Harassment or discrimination.
+
+22.4 Investigation Process
+All reports shall be reviewed by an independent party (HR, Legal, or the Board). Outcomes and corrective actions shall be communicated to the reporter where legally permissible.
+
+================================================================================
+SECTION 23: SOCIAL MEDIA AND PUBLIC COMMUNICATIONS
+================================================================================
+
+23.1 Personal Social Media Use
+Employees may use personal social media but must not:
+- Post content that discloses confidential SAN ACI information.
+- Impersonate the Company or its leadership.
+- Make statements that could be perceived as official Company positions.
+- Post content that violates this policy or brings the Company into disrepute.
+
+23.2 Official Company Communications
+Only designated spokespersons (CEO, CMO, or authorized PR personnel) may make public statements on behalf of SAN ACI. Employees must redirect media inquiries to the authorized spokesperson.
+
+23.3 Thought Leadership
+Employees are encouraged to share professional insights and industry knowledge on platforms like LinkedIn. Posts related to SAN ACI products, strategy, or clients must be reviewed and approved by Marketing and Legal before publication.
+
+23.4 Crisis Communications
+In the event of a cybersecurity incident, data breach, or public controversy, all external communications must follow the Crisis Communications Protocol overseen by the CEO and Communications team.
+
+================================================================================
+SECTION 24: RISK MANAGEMENT FRAMEWORK
+================================================================================
+
+24.1 Risk Identification
+SAN ACI shall maintain a Risk Register that identifies, categorizes, and tracks all material risks including operational, financial, legal, cybersecurity, AI, and reputational risks.
+
+24.2 Risk Assessment
+Each identified risk shall be assessed based on:
+- Likelihood of occurrence.
+- Potential impact if it occurs.
+- Current controls in place.
+
+24.3 Risk Treatment
+Risks shall be treated through one of four strategies:
+- MITIGATE: Implement controls to reduce likelihood or impact.
+- TRANSFER: Use insurance or contracts to shift financial risk.
+- ACCEPT: Acknowledge and monitor low-priority risks.
+- AVOID: Discontinue activities that generate unacceptable risk.
+
+24.4 Risk Owners
+Each risk must have a designated risk owner responsible for monitoring and managing the risk. Risk owners must report status to the Risk and Compliance Committee quarterly.
+
+24.5 Business Continuity Planning
+SAN ACI shall maintain a Business Continuity Plan (BCP) and Disaster Recovery Plan (DRP) that is tested at least annually. Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO) must be defined for all critical systems.
+
+================================================================================
+SECTION 25: INCIDENT RESPONSE POLICY
+================================================================================
+
+25.1 Incident Definition
+A security incident includes any actual or suspected unauthorized access, data breach, malware infection, system compromise, denial of service attack, or insider threat involving SAN ACI systems or client environments.
+
+25.2 Incident Response Team (IRT)
+SAN ACI shall maintain an Incident Response Team led by the CISO. Team members must be trained and certified in incident response procedures.
+
+25.3 Incident Classification
+Incidents shall be classified as:
+- P1 (Critical): Immediate risk to data confidentiality, company operations, or client environments. Response within 1 hour.
+- P2 (High): Significant risk with potential for escalation. Response within 4 hours.
+- P3 (Medium): Contained risk with limited impact. Response within 24 hours.
+- P4 (Low): Minor incident. Response within 72 hours.
+
+25.4 Incident Response Phases
+All incidents must follow these phases:
+1. Detection and Identification
+2. Containment
+3. Eradication
+4. Recovery
+5. Post-Incident Analysis and Lessons Learned
+
+25.5 Notification Requirements
+Incident notifications shall follow:
+- Internal: Notify CISO and CEO immediately upon detection of P1 or P2 incidents.
+- Client Notification: Per contractual obligations and applicable law.
+- Regulatory Notification: As required by GDPR, DPDPA, or other applicable law.
+
+25.6 Incident Documentation
+All incidents, regardless of severity, must be documented in the Incident Log with full details of what happened, what was affected, actions taken, and outcomes.
+
+================================================================================
+SECTION 26: COMPLIANCE AND REGULATORY ADHERENCE
+================================================================================
+
+26.1 Compliance Responsibility
+All employees share responsibility for compliance with applicable laws and regulations. The Legal and Compliance team is responsible for maintaining a Regulatory Compliance Calendar.
+
+26.2 Applicable Regulations
+SAN ACI shall maintain compliance with all regulations applicable to its business activities in each jurisdiction of operation including data protection laws, export control regulations, financial regulations, labor laws, and sector-specific cybersecurity mandates.
+
+26.3 Certifications and Audits
+SAN ACI shall pursue and maintain relevant security and compliance certifications including:
+- ISO/IEC 27001
+- SOC 2 Type II
+- Relevant government and industry security clearances as required by client contracts.
+
+26.4 Third-Party Audits
+External compliance audits must be facilitated fully and transparently. No employee shall obstruct, mislead, or withhold information from external auditors.
+
+26.5 Export Controls
+SAN ACI AI and cybersecurity technologies may be subject to export control regulations. Employees must obtain Legal approval before sharing or exporting controlled technologies or technical data to foreign nationals or countries.
+
+================================================================================
+SECTION 27: EXIT, TERMINATION, AND OFFBOARDING POLICY
+================================================================================
+
+27.1 Voluntary Resignation
+Employees must provide a written notice of resignation as per their contract (minimum 30 days for most roles, 60 days for senior roles). The Company may accept early exit at its discretion.
+
+27.2 Involuntary Termination
+Termination for cause shall be subject to a fair process including documented evidence, notice, and opportunity to respond, except in cases of gross misconduct where immediate termination may apply.
+
+27.3 Notice Period and Garden Leave
+Employees may be placed on garden leave during the notice period, especially if they have access to sensitive technical or business data.
+
+27.4 Offboarding Checklist
+Offboarding must include:
+- Revocation of all system access (within 24 hours of departure for involuntary termination).
+- Return of all company equipment.
+- Completion of knowledge transfer.
+- Final expense settlement.
+- Exit interview (voluntary).
+- Reminder of ongoing confidentiality, IP, and non-compete obligations.
+
+27.5 Non-Compete and Non-Solicitation
+As specified in the employment contract, employees may be subject to non-compete and non-solicitation restrictions for a defined period post-departure, within legally enforceable limits.
+
+================================================================================
+SECTION 28: AMENDMENTS AND DOCUMENT CONTROL
+================================================================================
+
+28.1 Review Cycle
+This Rules and Regulations document shall be reviewed and updated annually or whenever there is a material change to the Company's business, applicable laws, or operational environment.
+
+28.2 Amendment Process
+Proposed amendments must be submitted to the Legal and Compliance team. All amendments must be approved by the Board or CEO before taking effect. Major amendments shall require Board Resolution.
+
+28.3 Version Control
+All versions of this document shall be version-controlled and archived. The current version shall be accessible to all employees through the internal knowledge management system.
+
+28.4 Acknowledgement
+All employees and contractors must sign an acknowledgement confirming they have read, understood, and agree to comply with these Rules and Regulations at the time of onboarding and upon each major update.
+
+28.5 Conflict Resolution
+In the event of any conflict between this document and applicable law, applicable law shall prevail. In any conflict between this document and individual contracts, the Legal team shall determine precedence on a case-by-case basis.
+
+================================================================================
+DOCUMENT CONTROL INFORMATION
+================================================================================
+Document Title    : SAN ACI Company Rules and Regulations
+Version           : 1.0
+Created Date      : 2026-04-30
+Effective Date    : 2026-04-30
+Review Date       : 2027-04-30
+Owner             : SAN ACI Legal and Compliance Team
+Classification    : Internal — Confidential
+RAG Optimized     : Yes — Plain text, section-indexed, structured for semantic search
+
+================================================================================
+END OF DOCUMENT
+SAN ACI — Intelligent Security. Trusted Always.
+================================================================================
